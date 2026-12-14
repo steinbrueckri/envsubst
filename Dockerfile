@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 # hadolint ignore=DL3018
 RUN apk add --update --no-cache libintl gettext
 WORKDIR /workdir
